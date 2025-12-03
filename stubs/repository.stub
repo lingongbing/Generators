@@ -1,0 +1,9 @@
+<?php
+namespace App\Repositories;
+
+use App\Repositories\{{name}}RepositoryInterface;
+
+class {{name}}Repository implements {{name}}RepositoryInterface
+{
+    // implement methods
+}

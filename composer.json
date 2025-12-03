@@ -1,0 +1,21 @@
+{
+    "name": "lingb/generators",
+    "description": "代码生成器，支持Services、Repositories",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Lingb\\Generators\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "lingb",
+            "email": "lingongbing@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "illuminate/console": ">=11"
+    }
+}

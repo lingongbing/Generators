@@ -1,0 +1,13 @@
+<?php
+namespace App\Services;
+
+use App\Repositories\{{name}}RepositoryInterface;
+
+class {{name}}Service
+{
+    protected ${{name}}Repo;
+    public function __construct({{name}}RepositoryInterface ${{name}}Repo)
+    {
+        $this->{{name}}Repo = ${{name}}Repo;
+    }
+}
