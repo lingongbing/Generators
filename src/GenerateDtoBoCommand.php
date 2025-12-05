@@ -13,7 +13,7 @@ class GenerateDtoBoCommand extends Command
         {--dto-namespace=App\\DTOs}
         {--bo-namespace=App\\BOs}';
 
-    protected $description = 'Generate DTO and BO files from model name or table name (using Doctrine\DBAL for type analysis)';
+    protected $description = '生成指定模型对应的 DTO 和 BO 类';
 
     public function handle()
     {

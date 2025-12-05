@@ -7,7 +7,7 @@ use Illuminate\Console\Command;
 class LayerMakeCommand extends Command
 {
     protected $signature = 'make:layer {name} {--layers=repository,service}';
-    protected $description = 'Generate code layers (Repository, Service, etc)';
+    protected $description = '生成Repository、Service类';
 
     public function handle()
     {
