@@ -1,13 +1,11 @@
 <?php
-namespace App\Services;
+namespace App\Services\{{name}};
 
 use App\Repositories\{{name}}RepositoryInterface;
 
-class {{name}}Service
+readonly class {{name}}Service implements {{name}}ServiceInterface
 {
-    protected ${{name}}Repo;
-    public function __construct({{name}}RepositoryInterface ${{name}}Repo)
+    public function __construct(private {{name}}RepositoryInterface ${{name}}Repo)
     {
-        $this->{{name}}Repo = ${{name}}Repo;
     }
 }

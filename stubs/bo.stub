@@ -1,0 +1,23 @@
+<?php
+
+namespace {{namespace}};
+
+use {{dtoFullClass}};
+use {{modelFullClass}};
+
+class {{class}}BO
+{
+{{properties}}
+    public function __construct({{modelClass}} $model)
+    {
+{{constructorBody}}
+    }
+
+    // 可加入领域业务方法
+    public function toDTO(): {{dtoClass}}
+    {
+        return new {{dtoClass}}([
+{{toDTOBody}}
+        ]);
+    }
+}

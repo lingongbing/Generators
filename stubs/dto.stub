@@ -1,0 +1,19 @@
+<?php
+
+namespace {{namespace}};
+
+class {{class}}DTO
+{
+{{properties}}
+    public function __construct(array $data)
+    {
+{{constructorBody}}
+    }
+
+    public function toArray(): array
+    {
+        return [
+{{toArrayBody}}
+        ];
+    }
+}

@@ -1,0 +1,8 @@
+<?php
+
+namespace App\Services\{{name}};
+
+interface {{name}}ServiceInterface
+{
+    // 定义你的仓库接口方法
+}

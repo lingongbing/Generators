@@ -1,11 +1,19 @@
 {
     "name": "lingb/generators",
     "description": "代码生成器，支持Services、Repositories",
+    "version": "1.0.0",
     "type": "library",
     "license": "MIT",
     "autoload": {
         "psr-4": {
             "Lingb\\Generators\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Lingb\\Generators\\GeneratorsServiceProvider"
+            ]
         }
     },
     "authors": [
@@ -16,6 +24,7 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "illuminate/console": ">=11"
+        "illuminate/console": ">=11",
+        "doctrine/dbal": "^4.4"
     }
 }

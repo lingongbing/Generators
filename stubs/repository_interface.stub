@@ -1,0 +1,8 @@
+<?php
+
+namespace App\Repositories;
+
+interface {{name}}RepositoryInterface
+{
+    // 定义你的仓库接口方法
+}
